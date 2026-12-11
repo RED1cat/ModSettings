@@ -40,6 +40,18 @@
         <RunAnalyzersDuringBuild>false</RunAnalyzersDuringBuild>
         <RunAnalyzersDuringLiveAnalysis>false</RunAnalyzersDuringLiveAnalysis>
         <OutputType>Library</OutputType>
+        <PackageId>REDcat.Modding.TLD.$(AssemblyName)</PackageId>
+        <Title>REDcat.Modding.TLD.$(AssemblyName)</Title>
+        <Version>2.2.7</Version>
+        <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+        <AssemblyVersion>2.2.7</AssemblyVersion>
+        <FileVersion>2.2.7</FileVersion>
+        <Authors>REDcat</Authors>
+        <Company>REDcat</Company>
+        <Product>REDcat.Modding.TLD.$(AssemblyName)</Product>
+        <PackageProjectUrl>https://github.com/RED1cat/ModSettings</PackageProjectUrl>
+        <RepositoryUrl>https://github.com/RED1cat/ModSettings</RepositoryUrl>
+        <PackageLicenseFile>LICENSE</PackageLicenseFile>
     </PropertyGroup>
     <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
       <DefineConstants>$(DefineConstants);STEAMWORKS_WIN;UNITY_STANDALONE_WIN;STEAMWORKS_X64</DefineConstants>
@@ -60,76 +72,15 @@
             <Private>False</Private>
         </Reference>
     </ItemDefinitionGroup>
+    <ItemGroup>
+      <PackageReference Include="REDcat.Modding.TLD.Il2CppAssemblies" Version="2.61.0" />
+    </ItemGroup>
+    <ItemGroup>
+      <None Update="LICENSE">
+        <Pack>True</Pack>
+        <PackagePath>\</PackagePath>
+      </None>
+    </ItemGroup>
 
     <!--This is the list of assemblies that the mod references. Most of these are unnecessary for normal mods, but are included here for completeness.-->
-    <ItemGroup>
-        <Reference Include="Il2Cppcom.rlabrecque.steamworks.net">
-          <HintPath>..\..\..\..\Steam\steamapps\common\TheLongDark\MelonLoader\Il2CppAssemblies\Il2Cppcom.rlabrecque.steamworks.net.dll</HintPath>
-        </Reference>
-        <Reference Include="Il2CppInterop.Common">
-          <HintPath>W:\Steam\steamapps\common\TheLongDark\MelonLoader\net6\Il2CppInterop.Common.dll</HintPath>
-        </Reference>
-        <Reference Include="Il2CppInterop.Runtime">
-          <HintPath>W:\Steam\steamapps\common\TheLongDark\MelonLoader\net6\Il2CppInterop.Runtime.dll</HintPath>
-        </Reference>
-        <Reference Include="Il2Cppmscorlib">
-          <HintPath>..\..\..\..\Steam\steamapps\common\TheLongDark\MelonLoader\Il2CppAssemblies\Il2Cppmscorlib.dll</HintPath>
-        </Reference>
-        <Reference Include="MelonLoader" />
-        <Reference Include="0Harmony" />
-        <Reference Include="Assembly-CSharp" />
-        <Reference Include="Il2CppHOTween" />
-        <Reference Include="Il2CppSystem.Configuration" />
-        <Reference Include="Il2CppSystem" />
-        <Reference Include="Il2CppSystem.Runtime.Serialization" />
-        <Reference Include="Il2CppTLD.Addressables" />
-        <Reference Include="Il2CppTLD.Encryption" />
-        <Reference Include="Il2CppTLD.Game.Events.Runtime" />
-        <Reference Include="Il2CppTLD.GameplayTag" />
-        <Reference Include="Il2CppTLD.IO" />
-        <Reference Include="Il2CppTLD.Logging" />
-        <Reference Include="Il2CppTLD.OptionalContent" />
-        <Reference Include="Il2CppTLD.PDID" />
-        <Reference Include="Il2CppTLD.Platform" />
-        <Reference Include="Il2CppTLD.Profiling" />
-        <Reference Include="Il2CppTLD.RuntimeTest" />
-        <Reference Include="Il2CppTLD.SaveState" />
-        <Reference Include="Il2CppTLD.Serialization" />
-        <Reference Include="Il2CppTLD.Stats" />
-        <Reference Include="Il2CppTLD.TimeLib" />
-        <Reference Include="Il2CppTLD.Trial" />
-        <Reference Include="Il2CppTLD.UserGeneratedContent" />
-        <Reference Include="Newtonsoft.Json">
-          <HintPath>..\..\..\..\Steam\steamapps\common\TheLongDark\MelonLoader\net6\Newtonsoft.Json.dll</HintPath>
-        </Reference>
-        <Reference Include="Unity.Mathematics" />
-        <Reference Include="Unity.TextMeshPro" />
-        <Reference Include="UnityEngine.AssetBundleModule" />
-        <Reference Include="UnityEngine" />
-        <Reference Include="UnityEngine.CoreModule">
-          <HintPath>..\..\..\..\Steam\steamapps\common\TheLongDark\MelonLoader\Il2CppAssemblies\UnityEngine.CoreModule_Funky.dll</HintPath>
-        </Reference>
-        <Reference Include="UnityEngine.IMGUIModule">
-          <HintPath>..\..\..\..\Steam\steamapps\common\TheLongDark\MelonLoader\Il2CppAssemblies\UnityEngine.IMGUIModule.dll</HintPath>
-        </Reference>
-        <Reference Include="UnityEngine.InputLegacyModule" />
-        <Reference Include="UnityEngine.InputModule" />
-        <Reference Include="UnityEngine.Il2CppAssetBundleManager" />
-        <Reference Include="UnityEngine.Il2CppImageConversionManager" />
-        <Reference Include="UnityEngine.PhysicsModule">
-          <HintPath>..\..\..\..\Steam\steamapps\common\TheLongDark\MelonLoader\Il2CppAssemblies\UnityEngine.PhysicsModule.dll</HintPath>
-        </Reference>
-        <Reference Include="UnityEngine.TextRenderingModule">
-          <HintPath>..\..\..\..\Steam\steamapps\common\TheLongDark\MelonLoader\Il2CppAssemblies\UnityEngine.TextRenderingModule.dll</HintPath>
-        </Reference>
-        <Reference Include="UnityEngine.UI">
-          <HintPath>..\..\..\..\Steam\steamapps\common\TheLongDark\MelonLoader\Il2CppAssemblies\UnityEngine.UI.dll</HintPath>
-        </Reference>
-        <Reference Include="UnityEngine.UIElementsModule">
-          <HintPath>..\..\..\..\Steam\steamapps\common\TheLongDark\MelonLoader\Il2CppAssemblies\UnityEngine.UIElementsModule.dll</HintPath>
-        </Reference>
-        <Reference Include="UnityEngine.UIModule">
-          <HintPath>..\..\..\..\Steam\steamapps\common\TheLongDark\MelonLoader\Il2CppAssemblies\UnityEngine.UIModule.dll</HintPath>
-        </Reference>
-    </ItemGroup>
 </Project>
